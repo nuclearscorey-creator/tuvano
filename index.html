@@ -28,7 +28,7 @@
   .card h3 { margin: 0 0 6px; font-size: 1.05rem; }
   .card p { margin: 0; color: var(--dim); font-size: .96rem; }
   figure { margin: 0 0 22px; }
-  figure img { width: 100%; border-radius: 14px; border: 1px solid var(--line); display: block; }
+  figure img { width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--line); display: block; }
   figcaption { color: var(--dim); font-size: .9rem; margin-top: 8px; }
   .notice { background: var(--panel); border: 1px solid var(--line); border-left: 3px solid var(--green); border-radius: 12px; padding: 18px 22px; color: var(--dim); }
   footer { margin: 64px 0 40px; padding-top: 24px; border-top: 1px solid var(--line); color: var(--dim); font-size: .92rem; }
@@ -55,7 +55,7 @@
 
   <h2>What it does</h2>
   <div class="grid">
-    <div class="card"><h3>Live TV</h3><p>See the first channels while the library loads. Scroll through channels and their schedules, or narrow the list by name, country or group.</p></div>
+    <div class="card"><h3>Live TV</h3><p>Browse channel logos in Signal Wall, search by name, or filter by country or group. Open the programme guide to see what’s on, then select Back to channels to return to the grid.</p></div>
     <div class="card"><h3>Movies and Series</h3><p>Poster grid with categories and sorting, seasons and episodes, and resume from where you stopped.</p></div>
     <div class="card"><h3>Catch Up</h3><p>Browse past programmes in a timeline and replay them on supported channels.</p></div>
     <div class="card"><h3>Playback controls</h3><p>Use Wide and Full screen to expand the picture. Loading, retry and reload messages follow your app language.</p></div>
@@ -69,8 +69,12 @@
     <figcaption>Discover titles and return to recent viewing from Home.</figcaption>
   </figure>
   <figure>
-    <img src="live-tv.png" alt="Live TV showing a scrollable channel list and programme guide alongside a newscast" />
-    <figcaption>Scroll through channels and their schedules while live TV plays.</figcaption>
+    <img src="live-tv.png" alt="Signal Wall showing channel logos grouped beside the Live TV filters" width="1920" height="974" loading="lazy" />
+    <figcaption>Browse channel logos by group in Signal Wall.</figcaption>
+  </figure>
+  <figure>
+    <img src="programme-guide.png" alt="Programme Guide showing channel schedules and the Back to channels button" width="1920" height="974" loading="lazy" />
+    <figcaption>See what’s on, then select Back to channels to return to Signal Wall.</figcaption>
   </figure>
   <figure>
     <img src="catch-up.png" alt="Catch Up timeline with past programmes arranged by channel and time" loading="lazy" />
@@ -87,6 +91,10 @@
   <figure>
     <img src="player.png" alt="A live channel playing in Wide mode with playback controls below" loading="lazy" />
     <figcaption>Expand live playback with Wide or Full Screen.</figcaption>
+  </figure>
+  <figure>
+    <img src="live-news-wide.png" alt="The fictional Demo News 24 newscast playing in Tuvano’s Wide player" loading="lazy" />
+    <figcaption>Watch a live newscast in Wide mode.</figcaption>
   </figure>
   <p style="color:#9fb0c8;font-size:.9rem">Screenshots show fictional channels and titles with AI-generated demo imagery.
   Add your own authorized playlists to watch in Tuvano.</p>
